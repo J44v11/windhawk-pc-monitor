@@ -13,6 +13,8 @@
 /*
 # Monitor del PC en la barra de tareas
 
+![Barra con temperaturas](https://raw.githubusercontent.com/J44v11/windhawk-pc-monitor/main/docs/captura-barra-temperaturas.png)
+
 Muestra un panel compacto en la barra de tareas, por ejemplo:
 
     CPU 12% · RAM 48% · GPU 20%
